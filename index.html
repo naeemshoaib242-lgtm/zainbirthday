@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday Zain 🎉 (Mafi Maango Pehle)</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Noto+Nastaliq+Urdu&family=IM+Fell+English+SC&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --maroon: #7b0a1e;
+    --gold: #c9a227;
+    --cream: #fdf6e3;
+    --dark: #1a0a00;
+    --pink-accent: #e8507a;
+    --green-accent: #2e7d32;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background-color: var(--cream);
+    background-image:
+      radial-gradient(ellipse at top, #ffe4c4 0%, transparent 60%),
+      url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a227' fill-opacity='0.07'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    font-family: 'IM Fell English SC', serif;
+    color: var(--dark);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ── HEADER BANNER ── */
+  .site-header {
+    background: var(--maroon);
+    background-image: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 10px,
+      rgba(201,162,39,0.08) 10px,
+      rgba(201,162,39,0.08) 20px
+    );
+    padding: 18px 0 10px;
+    text-align: center;
+    border-bottom: 4px double var(--gold);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .site-header::before,
+  .site-header::after {
+    content: "✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦";
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    opacity: 0.6;
+  }
+
+  .site-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.3rem, 4vw, 2.2rem);
+    font-weight: 900;
+    font-style: italic;
+    color: var(--gold);
+    text-shadow: 2px 2px 0 #3d0009;
+    margin: 8px 0 4px;
+    letter-spacing: 2px;
+    animation: headerPulse 3s ease-in-out infinite;
+  }
+
+  .site-header .subtitle {
+    color: #ffcdd2;
+    font-size: 0.78rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-family: 'Caveat', cursive;
+    font-size: 1.1rem;
+  }
+
+  @keyframes headerPulse {
+    0%, 100% { text-shadow: 2px 2px 0 #3d0009, 0 0 10px rgba(201,162,39,0.3); }
+    50% { text-shadow: 2px 2px 0 #3d0009, 0 0 25px rgba(201,162,39,0.8); }
+  }
+
+  /* ── MAIN WRAPPER ── */
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 30px 16px 60px;
+  }
+
+  /* ── CERTIFIED STAMP ── */
+  .stamp-wrap {
+    text-align: center;
+    margin: 24px 0 10px;
+    animation: stampDrop 0.8s cubic-bezier(0.36, 0.07, 0.19, 0.97) 0.3s both;
+  }
+
+  @keyframes stampDrop {
+    0% { opacity: 0; transform: scale(3) rotate(-15deg); }
+    60% { transform: scale(0.9) rotate(2deg); }
+    100% { opacity: 1; transform: scale(1) rotate(0deg); }
+  }
+
+  .stamp {
+    display: inline-block;
+    border: 4px solid var(--maroon);
+    border-radius: 8px;
+    padding: 8px 22px;
+    color: var(--maroon);
+    font-size: clamp(1rem, 3vw, 1.5rem);
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    position: relative;
+    font-family: 'IM Fell English SC', serif;
+    box-shadow: inset 0 0 0 2px rgba(123,10,30,0.2);
+  }
+
+  .stamp::after {
+    content: "100% HARAMI CERTIFIED ✓";
+    position: absolute;
+    top: -12px; left: 50%; transform: translateX(-50%);
+    background: var(--cream);
+    padding: 0 8px;
+    font-size: 0.6rem;
+    letter-spacing: 5px;
+    color: var(--gold);
+    white-space: nowrap;
+  }
+
+  /* ── PROFILE CARD ── */
+  .profile-card {
+    background: white;
+    border: 2px solid var(--gold);
+    border-radius: 4px;
+    box-shadow: 8px 8px 0 var(--maroon), 0 0 0 1px rgba(201,162,39,0.3);
+    overflow: hidden;
+    margin: 28px 0;
+    animation: cardSlide 0.9s ease 0.5s both;
+  }
+
+  @keyframes cardSlide {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .card-header {
+    background: var(--maroon);
+    color: var(--gold);
+    text-align: center;
+    padding: 10px;
+    font-size: 0.7rem;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--gold);
+  }
+
+  .card-body {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 0;
+  }
+
+  @media (max-width: 600px) {
+    .card-body { grid-template-columns: 1fr; }
+  }
+
+  /* ── PHOTO SECTION ── */
+  .photo-col {
+    padding: 24px 20px;
+    border-right: 2px solid var(--gold);
+    background: linear-gradient(160deg, #fff8ee 0%, #fff 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .photo-frame {
+    position: relative;
+    width: 200px;
+    height: 240px;
+    cursor: pointer;
+  }
+
+  .photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    filter: sepia(15%) contrast(1.05);
+    transition: filter 0.3s;
+    border: 3px solid var(--gold);
+  }
+
+  /* Cringey overlays on the photo */
+  .photo-frame::before {
+    content: "😎";
+    position: absolute;
+    top: -18px;
+    right: -18px;
+    font-size: 2.4rem;
+    animation: spinEmoji 4s linear infinite;
+    z-index: 3;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+  }
+
+  @keyframes spinEmoji {
+    0% { transform: rotate(0deg) scale(1); }
+    25% { transform: rotate(-15deg) scale(1.2); }
+    50% { transform: rotate(10deg) scale(0.9); }
+    75% { transform: rotate(-8deg) scale(1.1); }
+    100% { transform: rotate(0deg) scale(1); }
+  }
+
+  .photo-frame::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      0deg,
+      rgba(0,0,0,0) 0px,
+      rgba(0,0,0,0) 3px,
+      rgba(0,0,0,0.03) 3px,
+      rgba(0,0,0,0.03) 4px
+    );
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  /* VHS label */
+  .vhs-label {
+    position: absolute;
+    bottom: 8px;
+    left: 0;
+    right: 0;
+    background: rgba(0,0,0,0.72);
+    color: #fff;
+    font-family: 'Courier New', monospace;
+    font-size: 0.58rem;
+    letter-spacing: 1px;
+    text-align: center;
+    padding: 3px 0;
+    z-index: 2;
+    animation: vhsFlicker 2s step-end infinite;
+  }
+
+  @keyframes vhsFlicker {
+    0%, 90%, 100% { opacity: 1; }
+    92%, 97% { opacity: 0.3; }
+    94% { opacity: 0.8; }
+  }
+
+  /* Hearts that float up */
+  .hearts-container {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    pointer-events: none;
+    z-index: 4;
+    overflow: hidden;
+  }
+
+  .heart {
+    position: absolute;
+    bottom: -20px;
+    font-size: 1.1rem;
+    opacity: 0;
+    animation: floatHeart 3s ease-in infinite;
+  }
+
+  .heart:nth-child(1) { left: 15%; animation-delay: 0s; }
+  .heart:nth-child(2) { left: 40%; animation-delay: 1s; font-size: 0.8rem; }
+  .heart:nth-child(3) { left: 70%; animation-delay: 2s; }
+  .heart:nth-child(4) { left: 25%; animation-delay: 1.5s; font-size: 0.7rem; }
+  .heart:nth-child(5) { left: 80%; animation-delay: 0.5s; font-size: 1.3rem; }
+
+  @keyframes floatHeart {
+    0% { opacity: 0; transform: translateY(0) scale(0.5); }
+    20% { opacity: 0.8; }
+    100% { opacity: 0; transform: translateY(-260px) scale(1.2) rotate(15deg); }
+  }
+
+  .photo-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 900;
+    font-style: italic;
+    color: var(--maroon);
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  .photo-name small {
+    display: block;
+    font-family: 'Caveat', cursive;
+    font-size: 0.9rem;
+    color: #888;
+    font-style: normal;
+    font-weight: 400;
+  }
+
+  .photo-age-badge {
+    background: var(--maroon);
+    color: var(--gold);
+    padding: 4px 14px;
+    border-radius: 2px;
+    font-size: 0.65rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+
+  /* ── BIO SECTION ── */
+  .bio-col {
+    padding: 22px 24px;
+  }
+
+  .bio-col h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--maroon);
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 6px;
+    margin-bottom: 14px;
+    letter-spacing: 1px;
+  }
+
+  .bio-row {
+    display: grid;
+    grid-template-columns: 38% 1fr;
+    gap: 6px 10px;
+    margin-bottom: 8px;
+    font-size: 0.82rem;
+    line-height: 1.5;
+  }
+
+  .bio-label {
+    color: var(--gold);
+    font-size: 0.68rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding-top: 2px;
+    font-family: 'IM Fell English SC', serif;
+  }
+
+  .bio-value {
+    color: var(--dark);
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 0.83rem;
+  }
+
+  .hobbies-list {
+    list-style: none;
+    padding: 0;
+  }
+
+  .hobbies-list li::before {
+    content: "→ ";
+    color: var(--pink-accent);
+    font-style: normal;
+  }
+
+  .hobbies-list li {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 0.83rem;
+    line-height: 1.8;
+  }
+
+  /* ── SECTION BLOCKS ── */
+  .section-block {
+    background: white;
+    border: 1px solid var(--gold);
+    border-left: 5px solid var(--maroon);
+    border-radius: 2px;
+    padding: 22px 26px;
+    margin-bottom: 24px;
+    box-shadow: 4px 4px 0 rgba(123,10,30,0.12);
+    animation: fadeUp 0.7s ease both;
+  }
+
+  .section-block:nth-child(2) { animation-delay: 0.1s; }
+  .section-block:nth-child(3) { animation-delay: 0.2s; }
+  .section-block:nth-child(4) { animation-delay: 0.3s; }
+  .section-block:nth-child(5) { animation-delay: 0.4s; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .section-block h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 900;
+    color: var(--maroon);
+    margin-bottom: 16px;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .section-block h3 .icon {
+    font-style: normal;
+    font-size: 1.3rem;
+  }
+
+  /* ── REVIEW CARDS ── */
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+  }
+
+  .review-card {
+    background: var(--cream);
+    border: 1px solid rgba(201,162,39,0.4);
+    border-radius: 4px;
+    padding: 16px;
+    position: relative;
+    transition: transform 0.2s;
+  }
+
+  .review-card:hover {
+    transform: rotate(-1deg) translateY(-3px);
+  }
+
+  .review-card::before {
+    content: "❝";
+    font-size: 3rem;
+    color: var(--gold);
+    opacity: 0.25;
+    position: absolute;
+    top: -8px;
+    left: 10px;
+    line-height: 1;
+    font-family: Georgia, serif;
+  }
+
+  .review-text {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 0.83rem;
+    line-height: 1.7;
+    color: #333;
+    position: relative;
+    z-index: 1;
+  }
+
+  .review-author {
+    margin-top: 10px;
+    font-size: 0.65rem;
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+
+  .stars {
+    color: var(--gold);
+    font-size: 0.8rem;
+    margin-top: 4px;
+  }
+
+  /* ── STATS ── */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 14px;
+  }
+
+  .stat-item {
+    text-align: center;
+    padding: 16px 10px;
+    border: 1px dashed var(--gold);
+    border-radius: 4px;
+    background: linear-gradient(135deg, #fff8ee, #fff);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: default;
+  }
+
+  .stat-item:hover {
+    transform: scale(1.04);
+    box-shadow: 0 4px 16px rgba(201,162,39,0.3);
+  }
+
+  .stat-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--maroon);
+    display: block;
+  }
+
+  .stat-label {
+    font-size: 0.63rem;
+    color: #888;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 4px;
+    display: block;
+  }
+
+  /* ── WISH SECTION ── */
+  .wish-section {
+    background: linear-gradient(135deg, var(--maroon) 0%, #4a0010 100%);
+    color: white;
+    border: 3px double var(--gold);
+    padding: 32px 28px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 24px;
+    border-radius: 2px;
+  }
+
+  .wish-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 15px,
+      rgba(201,162,39,0.05) 15px,
+      rgba(201,162,39,0.05) 30px
+    );
+  }
+
+  .wish-section h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.1rem, 3vw, 1.6rem);
+    font-style: italic;
+    color: var(--gold);
+    margin-bottom: 18px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .wish-section p {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.9rem;
+    line-height: 1.9;
+    color: #ffefd5;
+    position: relative;
+    z-index: 1;
+  }
+
+  .wish-list {
+    list-style: none;
+    text-align: left;
+    display: inline-block;
+    margin: 12px 0;
+  }
+
+  .wish-list li {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 0.88rem;
+    line-height: 2;
+    color: #ffefd5;
+  }
+
+  .wish-list li::before {
+    content: "☞ ";
+    color: var(--gold);
+  }
+
+  .wish-divider {
+    width: 60px;
+    height: 2px;
+    background: var(--gold);
+    margin: 16px auto;
+    opacity: 0.5;
+  }
+
+  /* ── OPENING LINE ── */
+  .opening-block {
+    text-align: center;
+    padding: 28px 20px;
+    border-bottom: 2px solid var(--gold);
+    margin-bottom: 28px;
+    background: white;
+    border: 1px solid var(--gold);
+    border-radius: 2px;
+    box-shadow: 4px 4px 0 rgba(123,10,30,0.1);
+    animation: fadeUp 0.7s ease both;
+  }
+
+  .opening-block p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: clamp(0.95rem, 2.5vw, 1.2rem);
+    color: var(--maroon);
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 0 auto 10px;
+  }
+
+  .opening-block .dua {
+    font-size: 0.75rem;
+    color: #888;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  /* ── ENDING ── */
+  .ending {
+    text-align: center;
+    padding: 28px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.2rem, 4vw, 1.8rem);
+    font-style: italic;
+    font-weight: 900;
+    color: var(--maroon);
+    animation: endingPop 1s ease 2s both;
+  }
+
+  @keyframes endingPop {
+    0% { opacity: 0; transform: scale(0.5); }
+    70% { transform: scale(1.15); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+
+  /* ── FIREWORKS / CONFETTI ── */
+  #confetti-canvas {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 999;
+  }
+
+  /* ── BIRTHDAY POPUP ── */
+  .popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.75);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: overlayIn 0.4s ease both;
+  }
+
+  @keyframes overlayIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  .popup-box {
+    background: var(--cream);
+    border: 3px double var(--gold);
+    border-radius: 4px;
+    padding: 36px 40px;
+    max-width: 420px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    animation: popupSlide 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.2s both;
+  }
+
+  @keyframes popupSlide {
+    from { opacity: 0; transform: scale(0.5) rotate(-5deg); }
+    to { opacity: 1; transform: scale(1) rotate(0deg); }
+  }
+
+  .popup-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 900;
+    font-style: italic;
+    color: var(--maroon);
+    margin-bottom: 10px;
+  }
+
+  .popup-box p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 22px;
+  }
+
+  .popup-btn {
+    background: var(--maroon);
+    color: var(--gold);
+    border: none;
+    padding: 12px 30px;
+    font-family: 'IM Fell English SC', serif;
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: background 0.2s, transform 0.1s;
+    display: block;
+    width: 100%;
+  }
+
+  .popup-btn:hover { background: #5a0715; transform: translateY(-2px); }
+
+  .popup-emojis {
+    font-size: 2.5rem;
+    margin-bottom: 14px;
+    display: block;
+    animation: wiggleEmojis 1s ease infinite;
+  }
+
+  @keyframes wiggleEmojis {
+    0%, 100% { transform: rotate(-5deg); }
+    50% { transform: rotate(5deg); }
+  }
+
+  /* ── ISLAMIYAT BADGE ── */
+  .fail-badge {
+    display: inline-block;
+    background: #fff3cd;
+    border: 2px solid #ffc107;
+    border-radius: 50px;
+    padding: 4px 14px;
+    font-size: 0.7rem;
+    color: #856404;
+    letter-spacing: 1px;
+    margin-top: 6px;
+    font-family: 'Caveat', cursive;
+    font-size: 0.9rem;
+    animation: badgeBounce 2s ease-in-out infinite;
+  }
+
+  @keyframes badgeBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+  }
+
+  /* ── SCROLLBAR ── */
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: var(--cream); }
+  ::-webkit-scrollbar-thumb { background: var(--maroon); border-radius: 4px; }
+
+  /* ── SHAKY PHOTO on hover ── */
+  .photo-frame:hover img {
+    animation: crazyShake 0.4s ease;
+    filter: sepia(40%) contrast(1.1) saturate(1.3);
+  }
+
+  @keyframes crazyShake {
+    0%, 100% { transform: rotate(0deg); }
+    15% { transform: rotate(-3deg) scale(1.04); }
+    30% { transform: rotate(4deg) scale(0.97); }
+    45% { transform: rotate(-2deg) scale(1.05); }
+    60% { transform: rotate(3deg) scale(0.98); }
+    75% { transform: rotate(-1deg) scale(1.02); }
+    90% { transform: rotate(2deg); }
+  }
+
+  /* Dramatic slow spotlight sweep */
+  .spotlight {
+    position: absolute;
+    top: -100%;
+    left: -100%;
+    width: 100px;
+    height: 400px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+    transform: rotate(30deg);
+    animation: spotlight 6s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 5;
+  }
+
+  @keyframes spotlight {
+    0% { left: -100%; }
+    50% { left: 300%; }
+    100% { left: 300%; }
+  }
+
+  .marque-bar {
+    background: var(--dark);
+    color: var(--gold);
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 8px 0;
+    overflow: hidden;
+    border-top: 1px solid var(--gold);
+    border-bottom: 1px solid var(--gold);
+    margin-bottom: 28px;
+  }
+
+  .marque-inner {
+    display: inline-block;
+    white-space: nowrap;
+    animation: marquee 20s linear infinite;
+  }
+
+  @keyframes marquee {
+    from { transform: translateX(100vw); }
+    to { transform: translateX(-100%); }
+  }
+</style>
+</head>
+<body>
+
+<!-- INTRO POPUP -->
+<div class="popup-overlay" id="popup">
+  <div class="popup-box">
+    <span class="popup-emojis">🎂💀🎂</span>
+    <h2>Attention Please</h2>
+    <p>
+      You are about to view the official government-recognized profile of<br>
+      <strong>Mohammad Zain</strong> — a man whose birth certificate is simultaneously
+      his achievement certificate, because that's the last exam he passed.
+    </p>
+    <button class="popup-btn" onclick="closePopup()">Theek Hai, Dikhao →</button>
+  </div>
+</div>
+
+<canvas id="confetti-canvas"></canvas>
+
+<!-- HEADER -->
+<header class="site-header">
+  <h1>Rishta Profile — Mubarak Ho Bhai</h1>
+  <p class="subtitle">Est. Whenever He Was Born (No One Was Counting)</p>
+</header>
+
+<!-- MARQUEE -->
+<div class="marque-bar">
+  <span class="marque-inner">
+    ✦ BREAKING NEWS: Man celebrates birthday after surviving another year without getting blocked by everyone he texted ✦ SOURCES CONFIRM: Still single ✦ LOCAL HERO: Failed Islamiyat — the one subject God was marking Himself ✦
+  </span>
+</div>
+
+<div class="container">
+
+  <!-- OPENING -->
+  <div class="opening-block">
+    <p>
+      "Happy Birthday to the only man who treats Instagram DMs like a startup —
+      high effort, no returns, but still somehow believes in the vision."
+    </p>
+    <p class="dua">— Filed under: Community Announcements, Lahore Division</p>
+  </div>
+
+  <!-- STAMP -->
+  <div class="stamp-wrap">
+    <div class="stamp">Rishta Profile — 100% Harami Certified</div>
+  </div>
+
+  <!-- MAIN PROFILE CARD -->
+  <div class="profile-card">
+    <div class="card-header">OFFICIAL BIODAATA — VERIFIED BY LOCAL AUNTIES</div>
+    <div class="card-body">
+
+      <!-- PHOTO -->
+      <div class="photo-col">
+        <div class="photo-frame" title="Click karo tou shake karta hai 😂">
+          <img src="zain.png" alt="Zain — The Man, The Myth, The Reply Guy" />
+          <div class="vhs-label">⬤ REC &nbsp;|&nbsp; ZAIN KI SHAADI NAHI HUI &nbsp;|&nbsp; 00:00:00</div>
+          <div class="hearts-container">
+            <span class="heart">💘</span>
+            <span class="heart">💌</span>
+            <span class="heart">❤️</span>
+            <span class="heart">😍</span>
+            <span class="heart">💞</span>
+          </div>
+          <div class="spotlight"></div>
+        </div>
+        <div class="photo-name">
+          Mohammad Zain
+          <small>"Talking Stage Specialist"</small>
+        </div>
+        <div class="photo-age-badge">Age: Old Enough To Know Better</div>
+        <div class="fail-badge">⚠️ Failed Islamiyat — Ustaad Ne Istifa De Diya</div>
+      </div>
+
+      <!-- BIO -->
+      <div class="bio-col">
+        <h2>Personal Particulars</h2>
+
+        <div class="bio-row">
+          <span class="bio-label">Occupation</span>
+          <span class="bio-value">Gym jaata hai, larkiyan disturb karta hai, dono mein average performance</span>
+        </div>
+        <div class="bio-row">
+          <span class="bio-label">Education</span>
+          <span class="bio-value">
+            Alhamdulillah passed somehow — except Islamiyat, which is remarkable
+            because the teacher was literally on his side
+          </span>
+        </div>
+        <div class="bio-row">
+          <span class="bio-label">Hobbies</span>
+          <span class="bio-value">
+            <ul class="hobbies-list">
+              <li>Replying "send pic" to strangers</li>
+              <li>Gym mirror selfies (workout optional)</li>
+              <li>Acting mysterious for absolutely no reason</li>
+              <li>Opening Quran only during exams (didn't help)</li>
+            </ul>
+          </span>
+        </div>
+        <div class="bio-row">
+          <span class="bio-label">Marital Status</span>
+          <span class="bio-value">Talking Stage — Permanently. His Tinder bio says "serious only" since 2020</span>
+        </div>
+        <div class="bio-row">
+          <span class="bio-label">Future Goals</span>
+          <span class="bio-value">Wants peace but keeps texting women. Wants Allah ki rehmat but failed Islamiyat. Living contradiction.</span>
+        </div>
+        <div class="bio-row">
+          <span class="bio-label">Religious Status</span>
+          <span class="bio-value">Muslim — magar Islamiyat mein F. Ustaad ne teen baar dobara check kiya, phir resignation letter likh diya.</span>
+        </div>
+        <div class="bio-row">
+          <span class="bio-label">Dietary Habits</span>
+          <span class="bio-value">Protein 100%, Brain 3%, Izzat 0%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REVIEWS -->
+  <div class="section-block">
+    <h3><span class="icon">⭐</span> Community Reviews — Auntie Network Approved</h3>
+    <div class="reviews-grid">
+
+      <div class="review-card">
+        <p class="review-text">
+          "Acha larka hai, bas har doosri larki ko 'Hello Sissa' se message bhejta hai — 
+          aur phir ussi sissa se love kar baitta hai. Advanced level sibling collection."
+        </p>
+        <div class="review-author">— Umair Naeem, His Step Daddy</div>
+        <div class="stars">★★☆☆☆</div>
+      </div>
+
+      <div class="review-card">
+        <p class="review-text">
+          "Failed Islamiyat. Teen baar paper check hua — pehle ustaad ne, phir head of department ne,
+          phir board ne. Teeno ne same result diya. Is consistency par koi toh MVP award do is bande ko."
+        </p>
+        <div class="review-author">— Islamiyat Teacher, Now Retired Early</div>
+        <div class="stars">★☆☆☆☆</div>
+      </div>
+
+      <div class="review-card">
+        <p class="review-text">
+          "Mysterious rehne ki koshish karta hai lekin sab ko pata hai uski stories
+          kaun dekh raha hai. Zain bhai, 'Active 2 minutes ago' se raaz nahi rehte."
+        </p>
+        <div class="review-author">— Anonymous, His Own Contact List</div>
+        <div class="stars">★★★☆☆</div>
+      </div>
+
+      <div class="review-card">
+        <p class="review-text">
+          "Is ne ek baar kisi larki ko propose kiya.
+          Is larki ne 'shukriya' bol ke block kar diya.
+          Woh aaj bhi khud ko mysterious samajhta hai.
+          Ab is ne CR ban ke poori class ko bhi hostage bana liya hai —
+          attendance proxy ke liye 'yaar ek kaam karo' wala message subah 8 baje aata hai."
+        </p>
+        <div class="review-author">— Close Friend, Still Suffering</div>
+        <div class="stars">★★★★☆</div>
+      </div>
+
+      <div class="review-card">
+        <p class="review-text">
+          "Allah isko hidayat de — specifically mein us 'hey' message ko lekar jo woh
+          24 alag contacts ko ek hi time par bhejta hai. Copy paste, bhai? Really?"
+        </p>
+        <div class="review-author">— General Public Dua</div>
+        <div class="stars">🤲🤲🤲🤲🤲</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="section-block">
+    <h3><span class="icon">📊</span> Vital Statistics — As Reported By Science</h3>
+    <div class="stats-grid">
+      <div class="stat-item">
+        <span class="stat-number">100%</span>
+        <span class="stat-label">Protein Intake</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">3%</span>
+        <span class="stat-label">Brain Usage</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">ILLEGAL</span>
+        <span class="stat-label">Female Interaction Confidence</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">F</span>
+        <span class="stat-label">Islamiyat Grade (Board Confirmed)</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">∞</span>
+        <span class="stat-label">Loyalty (to the Boys)</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">0</span>
+        <span class="stat-label">Green Ticks on Proposals</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- BIRTHDAY WISH -->
+  <div class="wish-section">
+    <h3>🎂 Official Birthday Dua — Signed, Sealed, Delivered 🎂</h3>
+    <p>
+      Happy Birthday bhai. May you finally:
+    </p>
+    <ul class="wish-list">
+      <li>Stop supporting Babar Azam and focus on studies (also please pass this time)</li>
+      <li>Stop falling in love every 8 business hours</li>
+      <li>Learn the difference between "sissa" and "love interest" — they are not the same</li>
+      <li>Pass Islamiyat in the next life since this one is already over</li>
+    </ul>
+    <div class="wish-divider"></div>
+    <p>
+      "May Allah protect innocent women from your 'hey' messages. Ameen."<br/>
+      "May your talking stage finally reach a destination — preferably not block."<br/>
+      "May your protein shakes finally reach your brain."
+    </p>
+  </div>
+
+  <!-- ENDING -->
+  <div class="ending">
+    Still our boy though ❤️
+    <br/>
+    <small style="font-size:0.6em; color:#888; font-family:'Caveat',cursive;">
+      ride or die — no matter how many larkiyan block you 🤝
+    </small>
+  </div>
+
+</div>
+
+<script>
+// ── CLOSE POPUP ──
+function closePopup() {
+  document.getElementById('popup').style.display = 'none';
+  startConfetti();
+}
+
+// ── CONFETTI ──
+const canvas = document.getElementById('confetti-canvas');
+const ctx = canvas.getContext('2d');
+let pieces = [];
+let running = false;
+
+function resizeCanvas() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas);
+
+function startConfetti() {
+  running = true;
+  const colors = ['#c9a227', '#7b0a1e', '#e8507a', '#fdf6e3', '#2e7d32', '#fff'];
+  for (let i = 0; i < 160; i++) {
+    pieces.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height - canvas.height,
+      r: Math.random() * 7 + 3,
+      d: Math.random() * 2 + 1,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      tilt: Math.random() * 10 - 5,
+      tiltSpeed: Math.random() * 0.1 + 0.05,
+      angle: 0,
+      shape: Math.random() > 0.5 ? 'circle' : 'rect'
+    });
+  }
+  animateConfetti();
+  setTimeout(() => { running = false; }, 5000);
+}
+
+function animateConfetti() {
+  if (!running && pieces.length === 0) return;
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  pieces.forEach((p, i) => {
+    p.angle += p.tiltSpeed;
+    p.y += p.d;
+    p.tilt = Math.sin(p.angle) * 10;
+    ctx.beginPath();
+    ctx.fillStyle = p.color;
+    if (p.shape === 'circle') {
+      ctx.arc(p.x + p.tilt, p.y, p.r, 0, Math.PI * 2);
+    } else {
+      ctx.rect(p.x + p.tilt, p.y, p.r * 2, p.r);
+    }
+    ctx.fill();
+    if (p.y > canvas.height) {
+      if (running) {
+        p.y = -10;
+        p.x = Math.random() * canvas.width;
+      } else {
+        pieces.splice(i, 1);
+      }
+    }
+  });
+  requestAnimationFrame(animateConfetti);
+}
+
+// Shake photo on click
+document.querySelector('.photo-frame').addEventListener('click', function() {
+  const img = this.querySelector('img');
+  img.style.animation = 'none';
+  img.offsetHeight; // reflow
+  img.style.animation = 'crazyShake 0.5s ease';
+  setTimeout(() => img.style.animation = '', 500);
+});
+</script>
+</body>
+</html>
